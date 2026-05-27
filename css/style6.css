@@ -1,0 +1,56 @@
+:root{
+    --templado: rgb(236,218,140);
+    --grisaseo: rgb(121,120,140);
+    --seminaranja: rgb(200,73,41);
+    --rojiso: hsl(348,97%,37%);
+}
+
+.container{
+    margin-top: 20px;
+    background: var(--grisaseo);
+}
+
+body{
+    font-family: 'Inter',sans-serif;
+    margin: 2em;
+}
+h2{
+    font-size: 2em;
+    font-weight: bold;
+}
+.panel1{
+    background: var(--templado);
+}
+.panel2{
+    background: var(--seminaranja);
+}
+
+fieldset{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#tarjetas{
+    width: 280px;
+    height: 280px;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 4px;
+    box-shadow: 3px 3px 6px rgba(0,0,0,0.3);
+}
+
+#tarjetas h4{
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+#tarjetas p{
+    font-size: 16px;
+}
+
+#tarjetas button{
+    float: right;
+    font-weight: bold;
+}
